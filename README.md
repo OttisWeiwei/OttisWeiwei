@@ -29,8 +29,8 @@
 ## 👋 About Me
 
 🧑‍💻 I'm **Ottis Chang**, AI Engineer.<br/>
-💼 Based in **Taipei, Taiwan**, working at **KGI Financial**.<br/>
-🌱 Currently an **AI Engineer** in Finance focusing on AI product development.<br/>
+💼 Based in **Taipei, Taiwan**, currently open to new opportunities.<br/>
+🌱 Experienced **AI Engineer** with a strong focus on AI product development.<br/>
 🏗️ Specialized in **building products from 0 to 1**, independently architecting an internal platform.<br/>
 🔗 **Implemented an image recognition summary feature** by integrating **Gemini LLM APIs**, successfully passing **POC validation**.<br/>
 🚀 Successfully deployed the system to the **production environment**, demonstrating full-cycle product delivery capability.<br/>
